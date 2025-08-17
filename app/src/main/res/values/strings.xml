@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">PraktikFragmentProject</string>
+    <string name="btnA_fragment">Fragment A</string>
+    <string name="btnB_fragment">Fragment B</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="fragmentA">Fragment A</string>
+    <string name="fragmentB">Fragment B</string>
+    <string name="submit">Submit</string>
+    <string name="to_submit_b">To Submit B</string>
+    <string name="input_data_hint">Input Data</string>
+    <string name="btn_pindah">Pindah Ke Halaman Fragment A</string>
+    <string name="result_fragmentB">Result Value Dari Fragment B</string>
+
+</resources>
